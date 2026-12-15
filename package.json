@@ -21,8 +21,8 @@
     "typescript": "^4.6.3"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node initiate && react-scripts start",
+    "build": "node initiate && react-scripts build",
     "test": "react-scripts test --silent",
     "test:watch": "npm test -- --watch",
     "test:coverage": "npm test -- --coverage --watchAll",
